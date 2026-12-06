@@ -13,7 +13,7 @@ dependencies = [
   "sqlmodel>=0.0.38",
   # passlib 1.7.4 expects bcrypt's legacy __about__ metadata; keep bcrypt pinned.
   "bcrypt==4.0.1",
-  "passlib==1.7.4",
+  "passlib==1.9.6",
 ]
 
 [project.optional-dependencies]
